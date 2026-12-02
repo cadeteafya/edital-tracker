@@ -1,6 +1,62 @@
 {
-  "lastSyncedAt": "2026-12-02T14:00:50+00:00",
+  "lastSyncedAt": "2026-12-02T14:30:44+00:00",
   "editals": [
+    {
+      "id": "ieppa-edital-residencia-medica-2027",
+      "source": {
+        "name": "IEPPA",
+        "shortName": "IEPPA",
+        "accentColor": "#f97316"
+      },
+      "originalTitle": "IEPPA 2027: edital para seleção de residência médica divulgado",
+      "rewrittenTitle": "IEPPA 2027: edital para seleção de residência médica divulgado",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/ieppa-edital-residencia-medica-2027/",
+      "officialUrl": "https://ieppa.selecao.net.br/informacoes/9",
+      "scrapedAt": "2026-12-02T14:30:43+00:00",
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "11/12/2026 a 05/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Prova objetiva e gabarito preliminar",
+          "date": "15/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos ao gabarito",
+          "date": "16 e 17/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito definitivo",
+          "date": "20/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Classificação preliminar",
+          "date": "22/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos à classificação",
+          "date": "23 e 24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final",
+          "date": "03/02/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Atenção: É de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
+      "fee": "R$ 700,00",
+      "revisions": []
+    },
     {
       "id": "hospital-escola-alvaro-alvim-edital-residencia-medica-2027",
       "source": {
