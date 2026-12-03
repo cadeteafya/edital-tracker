@@ -1,6 +1,82 @@
 {
-  "lastSyncedAt": "2026-12-03T13:30:46+00:00",
+  "lastSyncedAt": "2026-12-03T14:00:47+00:00",
   "editals": [
+    {
+      "id": "hospital-santa-virginia-edital-residencia-medica-2027",
+      "source": {
+        "name": "Hospital Santa Virgínia",
+        "shortName": "Hospital Santa Virgínia",
+        "accentColor": "#14b8a6"
+      },
+      "originalTitle": "Hospital Santa Virgínia divulga edital de Residência Médica 2027 com 11 vagas",
+      "rewrittenTitle": "Hospital Santa Virgínia divulga edital de Residência Médica 2027 com 11 vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-santa-virginia-edital-residencia-medica-2027/",
+      "officialUrl": "https://www.edudata.com.br/hsv27/hsv27_portal.asp",
+      "scrapedAt": "2026-12-03T14:00:44+00:00",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "15/12/2026 a 13/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Prazo para pagamento da taxa de inscrição",
+          "date": "14/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação dos locais de prova",
+          "date": "A partir de 21/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito preliminar",
+          "date": "24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito definitivo e resultado preliminar",
+          "date": "02/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final",
+          "date": "11/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Convocação para matrícula",
+          "date": "12/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas em 1ª chamada",
+          "date": "16 e 17/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas para vagas remanescentes",
+          "date": "A partir de 19/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Início das atividades",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Atenção: é de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
+      "fee": "R$ 700",
+      "revisions": []
+    },
     {
       "id": "ieppa-edital-residencia-medica-2027",
       "source": {
