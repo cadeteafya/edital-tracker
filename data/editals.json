@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-03T19:00:48+00:00",
+  "lastSyncedAt": "2026-12-03T19:30:48+00:00",
   "editals": [
     {
       "id": "hospital-santa-virginia-edital-residencia-medica-2027",
@@ -156,6 +156,46 @@
       ],
       "warningNote": "Atenção: é de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
       "fee": "R$ 600",
+      "revisions": []
+    },
+    {
+      "id": "prova-hrpp-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "Prova HRPP",
+        "shortName": "Prova HRPP",
+        "accentColor": "#f97316"
+      },
+      "originalTitle": "Prova HRPP 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova HRPP 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-hrpp-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "",
+      "scrapedAt": "2026-12-03T19:30:48+00:00",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "timeline": [],
+      "warningNote": "Aviso: este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
+      "revisions": []
+    },
+    {
+      "id": "prova-scmsp-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "Prova SCMSP",
+        "shortName": "Prova SCMSP",
+        "accentColor": "#22c55e"
+      },
+      "originalTitle": "Prova SCMSP 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova SCMSP 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-scmsp-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "https://www.concursosfcc.com.br/concursos/scmsp126/index.html",
+      "scrapedAt": "2026-12-03T19:30:48+00:00",
+      "publishedAt": "2026-12-03",
+      "updatedAt": "2026-12-03",
+      "timeline": [],
+      "warningNote": "Aviso: este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
       "revisions": []
     },
     {
