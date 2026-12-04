@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-04T22:30:43+00:00",
+  "lastSyncedAt": "2026-12-04T23:00:47+00:00",
   "editals": [
     {
       "id": "instituto-ortopedico-de-goiania-edital-residencia-medica-2027",
@@ -60,6 +60,46 @@
       ],
       "warningNote": "Atenção: é de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
       "fee": "R$ 700",
+      "revisions": []
+    },
+    {
+      "id": "prova-ses-go-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "Prova SES-GO",
+        "shortName": "Prova SES-GO",
+        "accentColor": "#dc2626"
+      },
+      "originalTitle": "Prova SES-GO 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova SES-GO 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-ses-go-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "https://sistemas.institutoverbena.ufg.br/2027/coreme-ses/",
+      "scrapedAt": "2026-12-04T23:00:46+00:00",
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "timeline": [],
+      "warningNote": "Aviso: este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
+      "revisions": []
+    },
+    {
+      "id": "prova-ipsemg-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "Prova IPSEMG",
+        "shortName": "Prova IPSEMG",
+        "accentColor": "#3b82f6"
+      },
+      "originalTitle": "Prova IPSEMG 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova IPSEMG 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-ipsemg-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "https://concursos.access.org.br/informacoes/175/",
+      "scrapedAt": "2026-12-04T23:00:47+00:00",
+      "publishedAt": "2026-12-04",
+      "updatedAt": "2026-12-04",
+      "timeline": [],
+      "warningNote": "Aviso: este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
       "revisions": []
     },
     {
