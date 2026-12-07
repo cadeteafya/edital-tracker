@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-07T17:00:51+00:00",
+  "lastSyncedAt": "2026-12-07T17:30:43+00:00",
   "editals": [
     {
       "id": "prova-uem-2027-o-que-levar-horarios-e-instrucoes-da-prova",
@@ -19,6 +19,117 @@
       "timeline": [],
       "warningNote": "Aviso : este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
       "fee": null,
+      "revisions": []
+    },
+    {
+      "id": "hospital-santa-rita-edital-residencia-medica-2027-2",
+      "source": {
+        "name": "Hospital Santa Rita",
+        "shortName": "Hospital Santa Rita",
+        "accentColor": "#22c55e"
+      },
+      "originalTitle": "Hospital Santa Rita divulga edital de Residência Médica 2027 com 29 vagas",
+      "rewrittenTitle": "Hospital Santa Rita divulga edital de Residência Médica 2027 com 29 vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-santa-rita-edital-residencia-medica-2027-2/",
+      "officialUrl": "https://www.hsr.org.br/?",
+      "scrapedAt": "2026-12-07T17:30:43+00:00",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "timeline": [
+        {
+          "label": "Publicação do edital",
+          "date": "03/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Período de inscrições",
+          "date": "18/12/2026 a 05/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Prazo para pagamento da taxa de inscrição",
+          "date": "Até 05/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Envio do currículo e documentos comprobatórios",
+          "date": "Até 05/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Homologação preliminar das inscrições",
+          "date": "06/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra a homologação preliminar",
+          "date": "Até 07/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Homologação definitiva e ensalamento",
+          "date": "08/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova teórica",
+          "date": "10/01/2027, às 14h",
+          "isRange": false
+        },
+        {
+          "label": "Entrevista",
+          "date": "10/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação do gabarito preliminar",
+          "date": "10/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra a prova objetiva",
+          "date": "Até 12/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos e gabarito definitivo",
+          "date": "15/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final preliminar",
+          "date": "25/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado final preliminar",
+          "date": "Até 26/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos",
+          "date": "29/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final definitivo",
+          "date": "29/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrícula",
+          "date": "01 a 04/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Início das atividades da Residência Médica",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Atenção: é de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
+      "fee": "R$ 650",
       "revisions": []
     },
     {
