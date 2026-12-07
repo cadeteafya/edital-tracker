@@ -1,6 +1,26 @@
 {
-  "lastSyncedAt": "2026-12-07T14:00:54+00:00",
+  "lastSyncedAt": "2026-12-07T14:30:54+00:00",
   "editals": [
+    {
+      "id": "prova-uem-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "Prova UEM",
+        "shortName": "Prova UEM",
+        "accentColor": "#dc2626"
+      },
+      "originalTitle": "Prova UEM 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova UEM 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-uem-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "https://coreme.uem.br/processo-seletivo/2027",
+      "scrapedAt": "2026-12-07T14:30:51+00:00",
+      "publishedAt": "2026-12-07",
+      "updatedAt": "2026-12-07",
+      "timeline": [],
+      "warningNote": "Aviso : este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
+      "revisions": []
+    },
     {
       "id": "instituto-ortopedico-de-goiania-edital-residencia-medica-2027",
       "source": {
