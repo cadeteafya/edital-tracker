@@ -1,6 +1,198 @@
 {
-  "lastSyncedAt": "2026-12-08T13:00:47+00:00",
+  "lastSyncedAt": "2026-12-08T13:30:52+00:00",
   "editals": [
+    {
+      "id": "unirg-edital-residencia-medica-2027",
+      "source": {
+        "name": "UnirG",
+        "shortName": "UnirG",
+        "accentColor": "#14b8a6"
+      },
+      "originalTitle": "UnirG abre inscrições para residência médica em 2027; confira o edital",
+      "rewrittenTitle": "UnirG abre inscrições para residência médica em 2027",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/unirg-edital-residencia-medica-2027/",
+      "officialUrl": "https://www.unirg.edu.br/residencia-medica",
+      "scrapedAt": "2026-12-08T13:30:47+00:00",
+      "publishedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "04/12/2026 a 15/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Locais de prova",
+          "date": "20/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva e gabarito preliminar",
+          "date": "21/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o gabarito",
+          "date": "22 a 24/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resposta aos recursos",
+          "date": "25/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado preliminar da primeira fase",
+          "date": "28/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado",
+          "date": "29 a 31/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado definitivo da primeira fase e convocação para envio de currículo",
+          "date": "05/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Envio do currículo e comprovantes",
+          "date": "11/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Convocação para segunda fase",
+          "date": "12/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Análise e arguição curricular",
+          "date": "15 e 16/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado preliminar da segunda fase",
+          "date": "18/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resposta aos recursos e resultado final",
+          "date": "22/02/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Atenção: É de inteira responsabilidade do candidato acompanhar atentamente a publicação de todos os atos, editais, comunicados e retificações referentes a este processo seletivo diretamente na página oficial da seleção .",
+      "fee": "R$ 600,00",
+      "revisions": []
+    },
+    {
+      "id": "heue-edital-residencia-medica-2027",
+      "source": {
+        "name": "HEUE",
+        "shortName": "HEUE",
+        "accentColor": "#22c55e"
+      },
+      "originalTitle": "HEUE divulga edital de Residência Médica 2027 com seis vagas",
+      "rewrittenTitle": "HEUE divulga edital de Residência Médica 2027 com seis vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/heue-edital-residencia-medica-2027/",
+      "officialUrl": "https://www.consesp.com.br/",
+      "scrapedAt": "2026-12-08T13:30:47+00:00",
+      "publishedAt": "2026-12-08",
+      "updatedAt": "2026-12-08",
+      "timeline": [
+        {
+          "label": "Divulgação do edital",
+          "date": "07/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Inscrições",
+          "date": "22/12/2026 a 03/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Solicitação de isenção da taxa de inscrição",
+          "date": "22 e 23/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos pedidos de isenção",
+          "date": "28/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado dos pedidos de isenção",
+          "date": "29/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos dos pedidos de isenção",
+          "date": "30/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Prazo para pagamento da taxa de inscrição",
+          "date": "04/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Homologação das inscrições e convocação para prova",
+          "date": "12/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra a homologação das inscrições",
+          "date": "13/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "21/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação dos gabaritos preliminares e cadernos de provas",
+          "date": "21/01/2027, após as 16h",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra os gabaritos preliminares",
+          "date": "21 a 23/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado preliminar da prova objetiva",
+          "date": "05/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado da prova objetiva",
+          "date": "06 e 07/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final e convocação para matrícula",
+          "date": "15/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrícula em primeira chamada",
+          "date": "17 e 18/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Início dos programas",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "É de responsabilidade do candidato a leitura integral do edital e o acompanhamento das publicações oficiais referentes ao processo seletivo.",
+      "fee": "R$ 600",
+      "revisions": []
+    },
     {
       "id": "prova-uem-2027-o-que-levar-horarios-e-instrucoes-da-prova",
       "source": {
