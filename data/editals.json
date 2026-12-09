@@ -1,6 +1,26 @@
 {
-  "lastSyncedAt": "2026-12-09T12:30:40+00:00",
+  "lastSyncedAt": "2026-12-09T13:01:00+00:00",
   "editals": [
+    {
+      "id": "concorrencia-ses-rj-residencia-medica-2027",
+      "source": {
+        "name": "SES-RJ",
+        "shortName": "SES-RJ",
+        "accentColor": "#3b82f6"
+      },
+      "originalTitle": "SES-RJ divulga concorrência da residência médica 2027",
+      "rewrittenTitle": "SES-RJ divulga concorrência da residência médica 2027",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/concorrencia-ses-rj-residencia-medica-2027/",
+      "officialUrl": "https://fundatec.org.br/portal/concursos/densidade.php?concurso=1146&idpub=511319",
+      "scrapedAt": "2026-12-09T13:00:57+00:00",
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "timeline": [],
+      "warningNote": null,
+      "fee": null,
+      "revisions": []
+    },
     {
       "id": "unirg-edital-residencia-medica-2027",
       "source": {
