@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-09T18:30:39+00:00",
+  "lastSyncedAt": "2026-12-09T19:00:46+00:00",
   "editals": [
     {
       "id": "concorrencia-ses-rj-residencia-medica-2027",
@@ -85,6 +85,127 @@
       ],
       "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo .",
       "fee": "R$ 600,00",
+      "revisions": []
+    },
+    {
+      "id": "resimed-2027-edital-residencia-medica",
+      "source": {
+        "name": "RESIMED",
+        "shortName": "RESIMED",
+        "accentColor": "#ef4444"
+      },
+      "originalTitle": "RESIMED 2027: divulgado edital de Residência Médica com 20 vagas",
+      "rewrittenTitle": "RESIMED 2027: divulgado edital de Residência Médica com 20 vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/resimed-2027-edital-residencia-medica/",
+      "officialUrl": "http://econ.rio.br/resimed",
+      "scrapedAt": "2026-12-09T19:00:46+00:00",
+      "publishedAt": "2026-12-09",
+      "updatedAt": "2026-12-09",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "04/12/2026 a 19/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Pagamento da taxa de inscrição",
+          "date": "Até 19/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Envio dos comprovantes para prova de títulos",
+          "date": "23/11/2026 a 19/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Emissão do Cartão de Confirmação de Inscrição",
+          "date": "21/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação da prova e do gabarito",
+          "date": "24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o gabarito",
+          "date": "25/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final da primeira fase",
+          "date": "28/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Reabertura do sistema para envio dos títulos",
+          "date": "29/01 a 01/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado preliminar da segunda fase",
+          "date": "11/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado preliminar da segunda fase",
+          "date": "12/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final da segunda fase",
+          "date": "15/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação da lista de classificação e convocação para matrícula",
+          "date": "15/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas",
+          "date": "16 e 17/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação da primeira lista de reclassificação",
+          "date": "18/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas da primeira reclassificação",
+          "date": "19 e 22/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Período para mudança na escolha do programa",
+          "date": "23 e 24/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação da segunda lista de reclassificação",
+          "date": "25/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas da segunda reclassificação",
+          "date": "26/02 e 01/03/2027",
+          "isRange": false
+        },
+        {
+          "label": "Início dos programas",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Veja os anexos do edital: Anexo 1 Anexo 2 Anexo 3 Anexo 4 Anexo 5",
+      "fee": "R$ 550",
       "revisions": []
     },
     {
