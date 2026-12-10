@@ -1,6 +1,132 @@
 {
-  "lastSyncedAt": "2026-12-10T16:30:44+00:00",
+  "lastSyncedAt": "2026-12-10T17:00:46+00:00",
   "editals": [
+    {
+      "id": "centro-universitario-adamantina-edital-residencia-medica-2027",
+      "source": {
+        "name": "Centro Universitário",
+        "shortName": "Centro Universitário",
+        "accentColor": "#22c55e"
+      },
+      "originalTitle": "Centro Universitário de Adamantina divulga edital de Residência Médica 2027 com seis vagas",
+      "rewrittenTitle": "Centro Universitário de Adamantina divulga edital de Residência Médica 2027 com seis vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/centro-universitario-adamantina-edital-residencia-medica-2027/",
+      "officialUrl": "https://sis.consesp.com.br/site/index.php?pg=concursos/info&codigo=5055",
+      "scrapedAt": "2026-12-10T17:00:45+00:00",
+      "publishedAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "timeline": [
+        {
+          "label": "Divulgação do edital",
+          "date": "09/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Inscrições",
+          "date": "24/12/2026 a 03/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Solicitação de redução da taxa de inscrição",
+          "date": "24 e 25/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos pedidos de redução",
+          "date": "28/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado dos pedidos de redução",
+          "date": "29/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos dos pedidos de redução",
+          "date": "30/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Prazo para pagamento da taxa de inscrição",
+          "date": "04/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Homologação das inscrições e convocação para prova",
+          "date": "08/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra a homologação das inscrições e convocação para prova",
+          "date": "09 e 10/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Simulado (pré-teste)",
+          "date": "12 e 13/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva virtual",
+          "date": "14/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação do gabarito preliminar",
+          "date": "14/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o gabarito preliminar",
+          "date": "14 e 15/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado da primeira fase e convocação para a segunda fase",
+          "date": "22/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado da primeira fase",
+          "date": "23 e 24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Envio dos currículos e documentos comprobatórios",
+          "date": "22 a 29/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado das duas fases",
+          "date": "05/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado das duas fases",
+          "date": "06 e 07/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final e convocação para matrícula",
+          "date": "18/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas em primeira chamada",
+          "date": "22 e 23/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Início dos programas",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "É de responsabilidade do candidato a leitura integral do edital e o acompanhamento das publicações oficiais referentes ao processo seletivo.",
+      "fee": "R$ 600",
+      "revisions": []
+    },
     {
       "id": "concorrencia-ses-rj-residencia-medica-2027",
       "source": {
