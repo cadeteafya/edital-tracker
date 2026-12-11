@@ -1,6 +1,26 @@
 {
-  "lastSyncedAt": "2026-12-11T20:00:41+00:00",
+  "lastSyncedAt": "2026-12-11T20:30:40+00:00",
   "editals": [
+    {
+      "id": "prova-sus-sp-2027-o-que-levar-horarios-e-instrucoes-da-prova",
+      "source": {
+        "name": "SUS-SP",
+        "shortName": "SUS-SP",
+        "accentColor": "#7c3aed"
+      },
+      "originalTitle": "Prova de Residência Médica SUS-SP 2027: o que levar, horários e instruções da prova",
+      "rewrittenTitle": "Prova de Residência Médica SUS-SP 2027: o que levar, horários e instruções da prova",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/prova-sus-sp-2027-o-que-levar-horarios-e-instrucoes-da-prova/",
+      "officialUrl": "https://www.vunesp.com.br/SESA2601",
+      "scrapedAt": "2026-12-11T20:30:39+00:00",
+      "publishedAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "timeline": [],
+      "warningNote": "Aviso: este texto tem caráter informativo e não substitui a leitura integral do edital, de seus anexos e dos comunicados oficiais do processo seletivo.",
+      "fee": null,
+      "revisions": []
+    },
     {
       "id": "centro-universitario-adamantina-edital-residencia-medica-2027",
       "source": {
