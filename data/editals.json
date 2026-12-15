@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-15T22:30:44+00:00",
+  "lastSyncedAt": "2026-12-15T23:00:48+00:00",
   "editals": [
     {
       "id": "nova-bene-edital-residencia-medica-2027",
@@ -774,6 +774,65 @@
           "title": "Residência Médica Einstein 2027: questões anuladas deixam de valer pontos",
           "timeline": [],
           "warningNote": "NP = Na × 100 ÷ TQV"
+        },
+        {
+          "capturedAt": "2026-12-15",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/sms-ponta-pora-edital-residencia-medica-2027/",
+          "title": "SMS-Ponta Porã divulga edital para residência médica 2027; inscrições estão abertas",
+          "timeline": [
+            {
+              "label": "Inscrições",
+              "date": "10/12/2026 a 10/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Prova objetiva e gabarito preliminar",
+              "date": "31/01/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra o gabarito",
+              "date": "01/02 a 02/02/2027 (até 17h)",
+              "isRange": true
+            },
+            {
+              "label": "Gabarito definitivo e nota preliminar",
+              "date": "03/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra a nota",
+              "date": "04/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da prova e convocação para validação das reservas",
+              "date": "05/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Validação das reservas",
+              "date": "11/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado preliminar da validação",
+              "date": "12/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos da validação",
+              "date": "15/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da validação e classificação final",
+              "date": "16/02/2027",
+              "isRange": false
+            }
+          ],
+          "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
         },
         {
           "capturedAt": "2026-12-15",
