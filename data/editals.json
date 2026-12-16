@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-16T18:30:40+00:00",
+  "lastSyncedAt": "2026-12-16T19:00:46+00:00",
   "editals": [
     {
       "id": "unifamaz-edital-residencia-medica-2027",
@@ -267,6 +267,77 @@
       ],
       "warningNote": null,
       "fee": "R$ 1.350,00",
+      "revisions": []
+    },
+    {
+      "id": "ibap-edital-residencia-medica-2027",
+      "source": {
+        "name": "IBAP",
+        "shortName": "IBAP",
+        "accentColor": "#14b8a6"
+      },
+      "originalTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
+      "rewrittenTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/ibap-edital-residencia-medica-2027/",
+      "officialUrl": "https://ibap.org.br/escola/cursos/residencia-em-oftalmologia/?utm_source=estrategia-med&utm_medium=referral&utm_campaign=residencia-2027&utm_content=divulgacao-edital",
+      "scrapedAt": "2026-12-16T19:00:44+00:00",
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "timeline": [
+        {
+          "label": "Inscrições, pedidos de isenção, atendimento especial e bonificação",
+          "date": "06/11/2026 a 11/01/2027 (até 16h)",
+          "isRange": true
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "26/01/2027, das 13h às 17h",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito preliminar",
+          "date": "27/01/2027, a partir das 18h",
+          "isRange": true
+        },
+        {
+          "label": "Recursos contra questões e gabarito",
+          "date": "28/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito definitivo e decisões dos recursos",
+          "date": "29/01/2027, a partir das 13h",
+          "isRange": true
+        },
+        {
+          "label": "Resultados preliminares da prova, bonificação e classificação",
+          "date": "29/01/2027, a partir das 17h",
+          "isRange": true
+        },
+        {
+          "label": "Recursos contra resultados preliminares",
+          "date": "01/02/2027, das 8h30 às 11h",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos",
+          "date": "01/02/2027, às 12h",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final",
+          "date": "01/02/2027, a partir das 13h",
+          "isRange": true
+        },
+        {
+          "label": "Convocação para escolha da vaga",
+          "date": "01/02/2027, a partir das 17h",
+          "isRange": true
+        }
+      ],
+      "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo .",
+      "fee": "R$ 980,00",
       "revisions": []
     },
     {
@@ -1451,6 +1522,109 @@
             {
               "label": "Resultado definitivo da validação e classificação final",
               "date": "16/02/2027",
+              "isRange": false
+            }
+          ],
+          "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
+        },
+        {
+          "capturedAt": "2026-12-15",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/sms-ponta-pora-edital-residencia-medica-2027/",
+          "title": "SMS-Ponta Porã divulga edital para residência médica 2027; inscrições estão abertas",
+          "timeline": [
+            {
+              "label": "Inscrições",
+              "date": "10/12/2026 a 10/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Prova objetiva e gabarito preliminar",
+              "date": "31/01/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra o gabarito",
+              "date": "01/02 a 02/02/2027 (até 17h)",
+              "isRange": true
+            },
+            {
+              "label": "Gabarito definitivo e nota preliminar",
+              "date": "03/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra a nota",
+              "date": "04/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da prova e convocação para validação das reservas",
+              "date": "05/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Validação das reservas",
+              "date": "11/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado preliminar da validação",
+              "date": "12/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos da validação",
+              "date": "15/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da validação e classificação final",
+              "date": "16/02/2027",
+              "isRange": false
+            }
+          ],
+          "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
+        },
+        {
+          "capturedAt": "2026-12-15",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/hospital-pasteur-edital-residencia-medica-2027/",
+          "title": "Hospital Pasteur 2027: edital de residência médica oferta duas vagas para R+",
+          "timeline": [
+            {
+              "label": "Inscrições",
+              "date": "04 a 20/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Prova objetiva",
+              "date": "24/01/2027",
+              "isRange": false
+            },
+            {
+              "label": "Gabarito preliminar",
+              "date": "24/01/2027, após as 19h",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra o gabarito",
+              "date": "24 a 26/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Resultado preliminar da prova objetiva",
+              "date": "01/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado preliminar da análise curricular",
+              "date": "12/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado final",
+              "date": "18/02/2027",
               "isRange": false
             }
           ],
