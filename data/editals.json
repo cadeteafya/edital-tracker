@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-23T21:51:01+00:00",
+  "lastSyncedAt": "2026-12-23T22:00:51+00:00",
   "editals": [
     {
       "id": "unitins-ses-to-edital-residencia-medica-2027",
@@ -139,401 +139,6 @@
       "revisions": []
     },
     {
-      "id": "hospital-sao-camilo-sao-luis-edital-residencia-medica-2027",
-      "source": {
-        "name": "Hospital São Camilo",
-        "shortName": "Hospital São Camilo",
-        "accentColor": "#ec4899"
-      },
-      "originalTitle": "Hospital São Camilo e São Luís divulga edital de Residência Médica 2027",
-      "rewrittenTitle": "Hospital São Camilo e São Luís divulga edital de Residência Médica 2027",
-      "examYear": 2027,
-      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-sao-camilo-sao-luis-edital-residencia-medica-2027/",
-      "officialUrl": "",
-      "scrapedAt": "2026-12-17T12:30:49+00:00",
-      "publishedAt": "2026-12-17",
-      "updatedAt": "2026-12-17",
-      "timeline": [
-        {
-          "label": "Inscrições",
-          "date": "14/12/2026 a 14/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Prova objetiva",
-          "date": "29/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Divulgação do gabarito",
-          "date": "01/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Divulgação da lista de classificação",
-          "date": "12/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Matrículas",
-          "date": "15 a 18/02/2027",
-          "isRange": true
-        },
-        {
-          "label": "Matrículas para vagas remanescentes",
-          "date": "22 a 24/02/2027",
-          "isRange": true
-        },
-        {
-          "label": "Início das atividades",
-          "date": "01/03/2027",
-          "isRange": false
-        }
-      ],
-      "warningNote": null,
-      "fee": "R$ 200",
-      "revisions": []
-    },
-    {
-      "id": "unifamaz-edital-residencia-medica-2027",
-      "source": {
-        "name": "Unifamaz",
-        "shortName": "Unifamaz",
-        "accentColor": "#10b981"
-      },
-      "originalTitle": "Unifamaz divulga edital de Residência Médica 2027 com duas vagas",
-      "rewrittenTitle": "Unifamaz divulga edital de Residência Médica 2027 com duas vagas",
-      "examYear": 2027,
-      "originalUrl": "https://med.estrategia.com/portal/noticias/unifamaz-edital-residencia-medica-2027/",
-      "officialUrl": "",
-      "scrapedAt": "2026-12-16T13:00:51+00:00",
-      "publishedAt": "2026-12-16",
-      "updatedAt": "2026-12-16",
-      "timeline": [
-        {
-          "label": "Publicação do edital",
-          "date": "14/12/2026",
-          "isRange": false
-        },
-        {
-          "label": "Inscrições e pagamento da taxa",
-          "date": "17/12/2026 a 08/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Homologação das inscrições",
-          "date": "11/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Cartão de inscrição",
-          "date": "12/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Prova teórica",
-          "date": "13/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Gabarito",
-          "date": "14/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos da prova teórica",
-          "date": "15 e 18/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado final da primeira etapa",
-          "date": "19/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Análise curricular",
-          "date": "19 a 21/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Resultado da análise curricular",
-          "date": "22/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos da análise curricular",
-          "date": "25/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado final",
-          "date": "26/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Matrículas",
-          "date": "27 a 29/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Chamadas subsequentes",
-          "date": "01 a 05/02/2027",
-          "isRange": true
-        },
-        {
-          "label": "Início das atividades",
-          "date": "01/03/2027",
-          "isRange": false
-        }
-      ],
-      "warningNote": "Atenção : é de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo.",
-      "fee": "R$ 500",
-      "revisions": []
-    },
-    {
-      "id": "hospital-dilson-godinho-edital-residencia-medica-2027",
-      "source": {
-        "name": "Hospital Dilson Godinho",
-        "shortName": "Hospital Dilson Godinho",
-        "accentColor": "#14b8a6"
-      },
-      "originalTitle": "Hospital Dilson Godinho divulga edital de Residência Médica 2027 com oito vagas",
-      "rewrittenTitle": "Hospital Dilson Godinho divulga edital de Residência Médica 2027 com oito vagas",
-      "examYear": 2027,
-      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-dilson-godinho-edital-residencia-medica-2027/",
-      "officialUrl": "https://www.hospitaldilsongodinho.org.br/",
-      "scrapedAt": "2026-12-16T16:00:47+00:00",
-      "publishedAt": "2026-12-16",
-      "updatedAt": "2026-12-16",
-      "timeline": [
-        {
-          "label": "Inscrições",
-          "date": "28/12/2026 a 11/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Solicitação de isenção da taxa",
-          "date": "28 e 29/12/2026",
-          "isRange": false
-        },
-        {
-          "label": "Resultado preliminar dos pedidos de isenção",
-          "date": "04/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos contra o indeferimento da isenção",
-          "date": "05/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado definitivo dos pedidos de isenção",
-          "date": "07/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Homologação das inscrições",
-          "date": "12 e 13/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Prova objetiva e entrega dos documentos do currículo",
-          "date": "24/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Divulgação do gabarito",
-          "date": "25/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos contra o gabarito",
-          "date": "26 a 27/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Resultado dos recursos contra o gabarito",
-          "date": "28/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado preliminar",
-          "date": "29/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos contra o resultado da 1ª e 2ª etapas",
-          "date": "30 a 31/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Resultado final definitivo e primeira convocação",
-          "date": "02/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Matrículas",
-          "date": "03 a 09/02/2027",
-          "isRange": true
-        },
-        {
-          "label": "Início dos programas",
-          "date": "01/03/2027",
-          "isRange": false
-        }
-      ],
-      "warningNote": null,
-      "fee": "R$ 400",
-      "revisions": []
-    },
-    {
-      "id": "hospital-dia-edital-residencia-medica-2027",
-      "source": {
-        "name": "Hospital Dia",
-        "shortName": "Hospital Dia",
-        "accentColor": "#0ea5e9"
-      },
-      "originalTitle": "Hospital Dia divulga edital de Residência Médica 2027 com três vagas",
-      "rewrittenTitle": "Hospital Dia divulga edital de Residência Médica 2027 com três vagas",
-      "examYear": 2027,
-      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-dia-edital-residencia-medica-2027/",
-      "officialUrl": "https://cocmt.com.br/",
-      "scrapedAt": "2026-12-16T17:30:42+00:00",
-      "publishedAt": "2026-12-16",
-      "updatedAt": "2026-12-16",
-      "timeline": [
-        {
-          "label": "Publicação do edital",
-          "date": "14/12/2026",
-          "isRange": false
-        },
-        {
-          "label": "Inscrições e envio do currículo",
-          "date": "30/12/2026 a 15/01/2027",
-          "isRange": true
-        },
-        {
-          "label": "Pagamento da taxa",
-          "date": "Até 15/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Confirmação das inscrições e relação candidato/vaga",
-          "date": "05/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Prova objetiva, gabarito e resultado preliminar",
-          "date": "14/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado preliminar da avaliação curricular",
-          "date": "14/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Recursos contra a prova objetiva e avaliação curricular",
-          "date": "15 e 16/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Gabarito e resultado definitivo da prova objetiva",
-          "date": "17/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Resultado final e primeira convocação",
-          "date": "19/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Matrículas – 1ª chamada",
-          "date": "22 e 23/02/2027",
-          "isRange": false
-        },
-        {
-          "label": "Início do programa",
-          "date": "01/03/2027",
-          "isRange": false
-        }
-      ],
-      "warningNote": null,
-      "fee": "R$ 1.350,00",
-      "revisions": []
-    },
-    {
-      "id": "ibap-edital-residencia-medica-2027",
-      "source": {
-        "name": "IBAP",
-        "shortName": "IBAP",
-        "accentColor": "#14b8a6"
-      },
-      "originalTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
-      "rewrittenTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
-      "examYear": 2027,
-      "originalUrl": "https://med.estrategia.com/portal/noticias/ibap-edital-residencia-medica-2027/",
-      "officialUrl": "https://ibap.org.br/escola/cursos/residencia-em-oftalmologia/?utm_source=estrategia-med&utm_medium=referral&utm_campaign=residencia-2027&utm_content=divulgacao-edital",
-      "scrapedAt": "2026-12-16T19:00:44+00:00",
-      "publishedAt": "2026-12-16",
-      "updatedAt": "2026-12-16",
-      "timeline": [
-        {
-          "label": "Inscrições, pedidos de isenção, atendimento especial e bonificação",
-          "date": "06/11/2026 a 11/01/2027 (até 16h)",
-          "isRange": true
-        },
-        {
-          "label": "Prova objetiva",
-          "date": "26/01/2027, das 13h às 17h",
-          "isRange": false
-        },
-        {
-          "label": "Gabarito preliminar",
-          "date": "27/01/2027, a partir das 18h",
-          "isRange": true
-        },
-        {
-          "label": "Recursos contra questões e gabarito",
-          "date": "28/01/2027",
-          "isRange": false
-        },
-        {
-          "label": "Gabarito definitivo e decisões dos recursos",
-          "date": "29/01/2027, a partir das 13h",
-          "isRange": true
-        },
-        {
-          "label": "Resultados preliminares da prova, bonificação e classificação",
-          "date": "29/01/2027, a partir das 17h",
-          "isRange": true
-        },
-        {
-          "label": "Recursos contra resultados preliminares",
-          "date": "01/02/2027, das 8h30 às 11h",
-          "isRange": false
-        },
-        {
-          "label": "Resultado dos recursos",
-          "date": "01/02/2027, às 12h",
-          "isRange": false
-        },
-        {
-          "label": "Resultado final",
-          "date": "01/02/2027, a partir das 13h",
-          "isRange": true
-        },
-        {
-          "label": "Convocação para escolha da vaga",
-          "date": "01/02/2027, a partir das 17h",
-          "isRange": true
-        }
-      ],
-      "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo .",
-      "fee": "R$ 980,00",
-      "revisions": []
-    },
-    {
       "id": "nova-bene-edital-residencia-medica-2027",
       "source": {
         "name": "Residência Médica",
@@ -544,10 +149,10 @@
       "rewrittenTitle": "Residência Médica 2027: Nova Benê abre 27 vagas em novo seletivo",
       "examYear": 2027,
       "originalUrl": "https://med.estrategia.com/portal/noticias/nova-bene-edital-residencia-medica-2027/",
-      "officialUrl": "https://www.smsapp.com.br/seletivo/processo.php?p=residencia-medica-2027-medicina-de-familia-e-comunidade",
+      "officialUrl": "https://transparencia.joaopessoa.pb.gov.br:8080/editais/visualizar-arquivo?id=2366",
       "scrapedAt": "2026-10-19T14:30:45+00:00",
       "publishedAt": "2026-10-19",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-21",
       "timeline": [
         {
           "label": "Inscrições",
@@ -28579,8 +28184,514 @@
             }
           ],
           "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
+        },
+        {
+          "capturedAt": "2026-12-15",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/hospital-pasteur-edital-residencia-medica-2027/",
+          "title": "Hospital Pasteur 2027: edital de residência médica oferta duas vagas para R+",
+          "timeline": [
+            {
+              "label": "Inscrições",
+              "date": "04 a 20/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Prova objetiva",
+              "date": "24/01/2027",
+              "isRange": false
+            },
+            {
+              "label": "Gabarito preliminar",
+              "date": "24/01/2027, após as 19h",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra o gabarito",
+              "date": "24 a 26/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Resultado preliminar da prova objetiva",
+              "date": "01/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado preliminar da análise curricular",
+              "date": "12/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado final",
+              "date": "18/02/2027",
+              "isRange": false
+            }
+          ],
+          "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
+        },
+        {
+          "capturedAt": "2026-12-15",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/sms-ponta-pora-edital-residencia-medica-2027/",
+          "title": "SMS-Ponta Porã divulga edital para residência médica 2027; inscrições estão abertas",
+          "timeline": [
+            {
+              "label": "Inscrições",
+              "date": "10/12/2026 a 10/01/2027",
+              "isRange": true
+            },
+            {
+              "label": "Prova objetiva e gabarito preliminar",
+              "date": "31/01/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra o gabarito",
+              "date": "01/02 a 02/02/2027 (até 17h)",
+              "isRange": true
+            },
+            {
+              "label": "Gabarito definitivo e nota preliminar",
+              "date": "03/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos contra a nota",
+              "date": "04/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da prova e convocação para validação das reservas",
+              "date": "05/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Validação das reservas",
+              "date": "11/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado preliminar da validação",
+              "date": "12/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Recursos da validação",
+              "date": "15/02/2027",
+              "isRange": false
+            },
+            {
+              "label": "Resultado definitivo da validação e classificação final",
+              "date": "16/02/2027",
+              "isRange": false
+            }
+          ],
+          "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo ."
+        },
+        {
+          "capturedAt": "2026-12-21",
+          "source": "retificação",
+          "url": "https://med.estrategia.com/portal/noticias/resultado-sms-joao-pessoa-residencia-medica-2027/",
+          "title": "SMS João Pessoa divulga resultado final da residência médica 2027",
+          "timeline": [],
+          "warningNote": null
         }
       ]
+    },
+    {
+      "id": "hospital-sao-camilo-sao-luis-edital-residencia-medica-2027",
+      "source": {
+        "name": "Hospital São Camilo",
+        "shortName": "Hospital São Camilo",
+        "accentColor": "#ec4899"
+      },
+      "originalTitle": "Hospital São Camilo e São Luís divulga edital de Residência Médica 2027",
+      "rewrittenTitle": "Hospital São Camilo e São Luís divulga edital de Residência Médica 2027",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-sao-camilo-sao-luis-edital-residencia-medica-2027/",
+      "officialUrl": "",
+      "scrapedAt": "2026-12-17T12:30:49+00:00",
+      "publishedAt": "2026-12-17",
+      "updatedAt": "2026-12-17",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "14/12/2026 a 14/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "29/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação do gabarito",
+          "date": "01/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação da lista de classificação",
+          "date": "12/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas",
+          "date": "15 a 18/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Matrículas para vagas remanescentes",
+          "date": "22 a 24/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Início das atividades",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": null,
+      "fee": "R$ 200",
+      "revisions": []
+    },
+    {
+      "id": "unifamaz-edital-residencia-medica-2027",
+      "source": {
+        "name": "Unifamaz",
+        "shortName": "Unifamaz",
+        "accentColor": "#10b981"
+      },
+      "originalTitle": "Unifamaz divulga edital de Residência Médica 2027 com duas vagas",
+      "rewrittenTitle": "Unifamaz divulga edital de Residência Médica 2027 com duas vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/unifamaz-edital-residencia-medica-2027/",
+      "officialUrl": "",
+      "scrapedAt": "2026-12-16T13:00:51+00:00",
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "timeline": [
+        {
+          "label": "Publicação do edital",
+          "date": "14/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Inscrições e pagamento da taxa",
+          "date": "17/12/2026 a 08/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Homologação das inscrições",
+          "date": "11/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Cartão de inscrição",
+          "date": "12/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova teórica",
+          "date": "13/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito",
+          "date": "14/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos da prova teórica",
+          "date": "15 e 18/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final da primeira etapa",
+          "date": "19/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Análise curricular",
+          "date": "19 a 21/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado da análise curricular",
+          "date": "22/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos da análise curricular",
+          "date": "25/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final",
+          "date": "26/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas",
+          "date": "27 a 29/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Chamadas subsequentes",
+          "date": "01 a 05/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Início das atividades",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": "Atenção : é de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo.",
+      "fee": "R$ 500",
+      "revisions": []
+    },
+    {
+      "id": "hospital-dilson-godinho-edital-residencia-medica-2027",
+      "source": {
+        "name": "Hospital Dilson Godinho",
+        "shortName": "Hospital Dilson Godinho",
+        "accentColor": "#14b8a6"
+      },
+      "originalTitle": "Hospital Dilson Godinho divulga edital de Residência Médica 2027 com oito vagas",
+      "rewrittenTitle": "Hospital Dilson Godinho divulga edital de Residência Médica 2027 com oito vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-dilson-godinho-edital-residencia-medica-2027/",
+      "officialUrl": "https://www.hospitaldilsongodinho.org.br/",
+      "scrapedAt": "2026-12-16T16:00:47+00:00",
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "timeline": [
+        {
+          "label": "Inscrições",
+          "date": "28/12/2026 a 11/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Solicitação de isenção da taxa",
+          "date": "28 e 29/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Resultado preliminar dos pedidos de isenção",
+          "date": "04/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o indeferimento da isenção",
+          "date": "05/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado definitivo dos pedidos de isenção",
+          "date": "07/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Homologação das inscrições",
+          "date": "12 e 13/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva e entrega dos documentos do currículo",
+          "date": "24/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Divulgação do gabarito",
+          "date": "25/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o gabarito",
+          "date": "26 a 27/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado dos recursos contra o gabarito",
+          "date": "28/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado preliminar",
+          "date": "29/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra o resultado da 1ª e 2ª etapas",
+          "date": "30 a 31/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Resultado final definitivo e primeira convocação",
+          "date": "02/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas",
+          "date": "03 a 09/02/2027",
+          "isRange": true
+        },
+        {
+          "label": "Início dos programas",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": null,
+      "fee": "R$ 400",
+      "revisions": []
+    },
+    {
+      "id": "hospital-dia-edital-residencia-medica-2027",
+      "source": {
+        "name": "Hospital Dia",
+        "shortName": "Hospital Dia",
+        "accentColor": "#0ea5e9"
+      },
+      "originalTitle": "Hospital Dia divulga edital de Residência Médica 2027 com três vagas",
+      "rewrittenTitle": "Hospital Dia divulga edital de Residência Médica 2027 com três vagas",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/hospital-dia-edital-residencia-medica-2027/",
+      "officialUrl": "https://cocmt.com.br/",
+      "scrapedAt": "2026-12-16T17:30:42+00:00",
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "timeline": [
+        {
+          "label": "Publicação do edital",
+          "date": "14/12/2026",
+          "isRange": false
+        },
+        {
+          "label": "Inscrições e envio do currículo",
+          "date": "30/12/2026 a 15/01/2027",
+          "isRange": true
+        },
+        {
+          "label": "Pagamento da taxa",
+          "date": "Até 15/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Confirmação das inscrições e relação candidato/vaga",
+          "date": "05/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Prova objetiva, gabarito e resultado preliminar",
+          "date": "14/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado preliminar da avaliação curricular",
+          "date": "14/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Recursos contra a prova objetiva e avaliação curricular",
+          "date": "15 e 16/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito e resultado definitivo da prova objetiva",
+          "date": "17/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final e primeira convocação",
+          "date": "19/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Matrículas – 1ª chamada",
+          "date": "22 e 23/02/2027",
+          "isRange": false
+        },
+        {
+          "label": "Início do programa",
+          "date": "01/03/2027",
+          "isRange": false
+        }
+      ],
+      "warningNote": null,
+      "fee": "R$ 1.350,00",
+      "revisions": []
+    },
+    {
+      "id": "ibap-edital-residencia-medica-2027",
+      "source": {
+        "name": "IBAP",
+        "shortName": "IBAP",
+        "accentColor": "#14b8a6"
+      },
+      "originalTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
+      "rewrittenTitle": "IBAP 2027: edital de residência oferta 10 vagas em Oftalmologia",
+      "examYear": 2027,
+      "originalUrl": "https://med.estrategia.com/portal/noticias/ibap-edital-residencia-medica-2027/",
+      "officialUrl": "https://ibap.org.br/escola/cursos/residencia-em-oftalmologia/?utm_source=estrategia-med&utm_medium=referral&utm_campaign=residencia-2027&utm_content=divulgacao-edital",
+      "scrapedAt": "2026-12-16T19:00:44+00:00",
+      "publishedAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "timeline": [
+        {
+          "label": "Inscrições, pedidos de isenção, atendimento especial e bonificação",
+          "date": "06/11/2026 a 11/01/2027 (até 16h)",
+          "isRange": true
+        },
+        {
+          "label": "Prova objetiva",
+          "date": "26/01/2027, das 13h às 17h",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito preliminar",
+          "date": "27/01/2027, a partir das 18h",
+          "isRange": true
+        },
+        {
+          "label": "Recursos contra questões e gabarito",
+          "date": "28/01/2027",
+          "isRange": false
+        },
+        {
+          "label": "Gabarito definitivo e decisões dos recursos",
+          "date": "29/01/2027, a partir das 13h",
+          "isRange": true
+        },
+        {
+          "label": "Resultados preliminares da prova, bonificação e classificação",
+          "date": "29/01/2027, a partir das 17h",
+          "isRange": true
+        },
+        {
+          "label": "Recursos contra resultados preliminares",
+          "date": "01/02/2027, das 8h30 às 11h",
+          "isRange": false
+        },
+        {
+          "label": "Resultado dos recursos",
+          "date": "01/02/2027, às 12h",
+          "isRange": false
+        },
+        {
+          "label": "Resultado final",
+          "date": "01/02/2027, a partir das 13h",
+          "isRange": true
+        },
+        {
+          "label": "Convocação para escolha da vaga",
+          "date": "01/02/2027, a partir das 17h",
+          "isRange": true
+        }
+      ],
+      "warningNote": "Atenção: É de inteira responsabilidade do candidato o acompanhamento de todas as publicações oficiais na página destinada ao processo seletivo .",
+      "fee": "R$ 980,00",
+      "revisions": []
     },
     {
       "id": "hospital-de-amor-de-lagarto-edital-de-residencia-medica-2027",
